@@ -1,0 +1,13 @@
+{
+  "actorOutputSchemaVersion": 1,
+  "title": "EU & Global Public Tenders Output",
+  "description": "Structured B2B public procurement notices from official World Bank and EU TED APIs.",
+  "properties": {
+    "tendersDataset": {
+      "type": "string",
+      "title": "Public Tenders Dataset (JSON / CSV / MCP)",
+      "description": "Dataset containing structured public procurement and tender notices.",
+      "template": "{{links.apiDefaultDatasetUrl}}/items"
+    }
+  }
+}
