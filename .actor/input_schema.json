@@ -22,8 +22,11 @@
       "type": "integer",
       "default": 15,
       "minimum": 1,
-      "maximum": 50
+      "maximum": 50,
+      "description": "Maximum number of public procurement notices to return."
     }
   },
-  "required": ["keyword"]
+  "required": [
+    "keyword"
+  ]
 }
