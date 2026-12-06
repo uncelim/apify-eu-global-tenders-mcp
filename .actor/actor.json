@@ -1,0 +1,12 @@
+{
+  "actorSpecification": 1,
+  "name": "eu-global-public-tenders-mcp",
+  "title": "EU & Global Public Tenders Radar MCP (World Bank + EU TED Procurement)",
+  "description": "Structured B2B public procurement notices from official World Bank & EU TED open APIs formatted for AI sales agents, n8n workflows, and MCP servers.",
+  "version": "1.0",
+  "meta": {
+    "templateId": "python-start"
+  },
+  "input": "./input_schema.json",
+  "dockerfile": "../Dockerfile"
+}
