@@ -1,0 +1,111 @@
+{
+  "actorSpecification": 1,
+  "fields": {
+    "type": "object",
+    "properties": {
+      "source": {
+        "type": "string",
+        "title": "Source Portal",
+        "description": "World Bank or EU TED"
+      },
+      "id": {
+        "type": "string",
+        "title": "Notice ID",
+        "description": "Official procurement notice identifier"
+      },
+      "title": {
+        "type": "string",
+        "title": "Tender Title",
+        "description": "Project or tender notice title"
+      },
+      "country": {
+        "type": "string",
+        "title": "Country",
+        "description": "Target country or region"
+      },
+      "publishedDate": {
+        "type": "string",
+        "title": "Published Date",
+        "description": "Publication date"
+      },
+      "deadlineDate": {
+        "type": [
+          "string",
+          "null"
+        ],
+        "title": "Deadline Date",
+        "description": "Submission deadline if specified"
+      },
+      "sector": {
+        "type": "string",
+        "title": "Sector / Procurement Method",
+        "description": "Industry sector or procurement method"
+      },
+      "url": {
+        "type": "string",
+        "title": "Official Notice URL",
+        "description": "Direct link to the official tender notice"
+      }
+    },
+    "required": [
+      "source",
+      "id",
+      "title",
+      "url"
+    ]
+  },
+  "views": {
+    "overview": {
+      "title": "Public Tenders Overview",
+      "transformation": {
+        "fields": [
+          "source",
+          "id",
+          "title",
+          "country",
+          "publishedDate",
+          "deadlineDate",
+          "sector",
+          "url"
+        ]
+      },
+      "display": {
+        "component": "table",
+        "properties": {
+          "source": {
+            "label": "Source",
+            "format": "text"
+          },
+          "id": {
+            "label": "Notice ID",
+            "format": "text"
+          },
+          "title": {
+            "label": "Tender Title",
+            "format": "text"
+          },
+          "country": {
+            "label": "Country",
+            "format": "text"
+          },
+          "publishedDate": {
+            "label": "Published",
+            "format": "text"
+          },
+          "deadlineDate": {
+            "label": "Deadline",
+            "format": "text"
+          },
+          "sector": {
+            "label": "Sector",
+            "format": "text"
+          },
+          "url": {
+            "label": "Official URL",
+            "format": "link"
+          }
+        }
+      }
+    }
+  }
+}
